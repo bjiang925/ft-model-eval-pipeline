@@ -1,0 +1,14 @@
+# ── Model cache (heavy files go to your data drive) ──────────────
+hf_cache_dir: "/data/ai4s_group/eval_cache/huggingface"
+
+# ── BERTScore model ───────────────────────────────────────────────
+bertscore_model: "microsoft/deberta-v2-xlarge-mnli"
+
+# ── Numerical tolerance for Execution Accuracy ───────────────────
+numeric_tolerance: 1.0e-4
+
+# ── Key names inside your JSON files ─────────────────────────────
+# predictions file: the key that holds the model's output string
+pred_key: "prediction"
+# references file: the key that holds the ground truth answer
+gold_key: "answer"
